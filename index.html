@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>FitLife Gym</title>
+  </head>
+  <body>
+    <header>
+      <section>
+        <div class="navigation container-p">
+          <div class="logo">FITLIFE</div>
+
+          <nav class="nav-link">
+            <ul>
+              <li class="link"><a href="#home">Plans</a></li>
+              <li class="link"><a href="#about">Schedule</a></li>
+              <li class="link"><a href="#features">Features</a></li>
+              <li class="link"><a href="#signup">Join</a></li>
+            </ul>
+          </nav>
+        </div>
+      </section>
+      <section class="intro">
+        <h1 class="intro-head">TRANSFORM YOUR LIFE</h1>
+        <p class="intro-body">
+          Premium fitness experience with world-class trainers and equipments
+        </p>
+        <button class="intro-button">Start your journey</button>
+      </section>
+    </header>
+
+    <main>
+      <section class="rates">
+        <h2>Membership Plans</h2>
+        <div class="card">
+          <div class="plans">
+            <h3>Basic</h3>
+            <h1>$29<span>/month</span></h1>
+            <ul>
+              <li>Gym access (6am-10pm)</li>
+              <li>Cardio equipments</li>
+              <li>Weight training area</li>
+              <li>Locker room</li>
+              <li>Free WiFi</li>
+            </ul>
+            <button class="plan-button">Select plan</button>
+          </div>
+
+          <div class="plans pro">
+            <span class="badge">MOST POPULAR</span>
+            <h3>Pro</h3>
+            <h1>$59<span>/month</span></h1>
+            <ul>
+              <li>24/7 gym access (6am-10pm)</li>
+              <li>All equipments access</li>
+              <li>Group fitness classes</li>
+              <li>Personal trainer (2x/month)</li>
+              <li>Nutrition consultation</li>
+              <li>Sauna & steam room</li>
+            </ul>
+            <button class="plan-button">Select plan</button>
+          </div>
+
+          <div class="plans">
+            <h3>Elite</h3>
+            <h1>$99<span>/month</span></h1>
+            <ul>
+              <li>Everything in Pro</li>
+              <li>Personal trainer (8x/month)</li>
+              <li>Custom meal plans</li>
+              <li>Massage therapy</li>
+              <li>Guest privileges</li>
+              <li>Premium Locker</li>
+            </ul>
+            <button class="plan-button">Select plan</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="classes">
+        <h2>This Week's Classes</h2>
+        <table>
+          <tr>
+            <th>Time</th>
+            <th>Class</th>
+            <th>Instructor</th>
+            <th>Duration</th>
+            <th>Level</th>
+          </tr>
+          <tr>
+            <td><span class="time">6:00 AM</span></td>
+            <td>Sunrise Yoga</td>
+            <td>Sarah Johnson</td>
+            <td>60 min</td>
+            <td>All Levels</td>
+          </tr>
+          <tr>
+            <td><span class="time">7:30 AM</span></td>
+            <td>HIIT Bootcamp</td>
+            <td>Mike Chen</td>
+            <td>45 min</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td><span class="time">9:00 AM</span></td>
+            <td>Spin Class</td>
+            <td>Emma Davis</td>
+            <td>45 min</td>
+            <td>All Levels</td>
+          </tr>
+          <tr>
+            <td><span class="time">12:00 PM</span></td>
+            <td>Power Lifting</td>
+            <td>Alex Rodriguez</td>
+            <td>60 min</td>
+            <td>Advanced</td>
+          </tr>
+          <tr>
+            <td><span class="time">5:30 PM</span></td>
+            <td>Zumba Dance</td>
+            <td>Lisa Martinez</td>
+            <td>50 min</td>
+            <td>All Levels</td>
+          </tr>
+          <tr>
+            <td><span class="time">7:00 PM</span></td>
+            <td>Boxing Fitness</td>
+            <td>James Wilson</td>
+            <td>60 min</td>
+            <td>Intermediate</td>
+          </tr>
+        </table>
+      </section>
+      <section class="why">
+        <h2>Why Choose FitLife?</h2>
+        <div class="features">
+          <div>
+            <img
+              src="https://img.icons8.com/?size=100&id=1KhQR82Cjj4n&format=png&color=000000"
+              alt=""
+            />
+            <h4>Modern Equipment</h4>
+            <p>State-of-the-art machines</p>
+          </div>
+          <div>
+            <img
+              src="https://img.icons8.com/?size=100&id=It896tGDpJkE&format=png&color=000000"
+              alt=""
+            />
+            <h4>Expert Trainers</h4>
+            <p>Certified professionals</p>
+          </div>
+          <div>
+            <img
+              src="https://img.icons8.com/?size=100&id=113650&format=png&color=000000"
+              alt=""
+            />
+            <h4>Flexible Hours</h4>
+            <p>24/7 access available</p>
+          </div>
+          <div>
+            <img
+              src="https://img.icons8.com/?size=100&id=b2toE3wAi2oY&format=png&color=000000"
+              alt=""
+            />
+            <h4>Results Driven</h4>
+            <p>Programs designed for goals</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="join">
+        <h2>Join FitLife Today</h2>
+
+        <form class="form">
+          <!-- <h4>First Name *</h4> -->
+          <br />
+          <!-- Names -->
+          <div class="row">
+            <div class="form-group">
+              <label for="first-name"
+                >First Name <span class="required">*</span></label
+              >
+              <input type="text" id="first-name" name="first_name" required />
+            </div>
+            <div class="form-group">
+              <label for="last-name"
+                >Last Name <span class="required">*</span></label
+              >
+              <input type="text" id="last-name" name="last_name" required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="form-group">
+              <label for="email"
+                >Email Address <span class="required">*</span></label
+              >
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="phone"
+                >Phone Number <span class="required">*</span></label
+              >
+              <input type="tel" id="phone" name="phone" required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="form-group">
+              <label for="dob"
+                >Date of Birth <span class="required">*</span></label
+              >
+              <input type="date" id="dob" name="dob" required />
+            </div>
+            <div class="form-group">
+              <label for="membership_plan"
+                >Membership Plan <span class="required">*</span></label
+              >
+              <select id="membership_plan" name="membership_plan" required>
+                <option value="">Select Plan</option>
+                <option value="basic">Basic</option>
+                <option value="standard">Standard</option>
+                <option value="premium">Premium</option>
+              </select>
+            </div>
+          </div>
+          <h3>Fitness Goals <span>(Select all that apply)</span></h3>
+          <!-- Goals -->
+          <div class="check">
+            <label><input type="checkbox" /> Weight Loss</label>
+            <label><input type="checkbox" /> Build Muscle</label>
+            <label><input type="checkbox" /> Improve Cardio</label>
+            <label><input type="checkbox" /> Flexibility</label>
+          </div>
+          <h3>Experience Level *</h3>
+          <div class="radio">
+            <label><input type="radio" name="experience" /> Beginner</label>
+            <label><input type="radio" name="experience" /> Intermediate</label>
+            <label><input type="radio" name="experience" /> Advanced</label>
+          </div>
+
+          <h3 class="condition">
+            Medical conditions or Injuries <span option>(Optional)</span>
+          </h3>
+          <!-- Message -->
+          <textarea
+            name="message"
+            placeholder="Medical conditions or injuries (optional)"
+          ></textarea>
+
+          <!-- Terms -->
+          <label class="terms">
+            <input type="checkbox" required />
+            I agree to the membership terms and conditions *
+          </label>
+
+          <button class="submit-button" type="submit">
+            Complete Registration
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-section">
+          <h4>Contact Us</h4>
+          <p>📍 456 Fitness Avenue, Los Angeles, CA 90038</p>
+          <p>📞 (555) 789-0123</p>
+          <p>✉ info@fitlegym.com</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <p>Membership Plans</p>
+          <p>Class Schedule</p>
+          <p>Our Features</p>
+          <p>Join Now</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Hours</h4>
+          <p>Monday - Friday: 5:00 AM - 11:00 PM</p>
+          <p>Saturday - Sunday: 6:00 AM - 10:00 PM</p>
+          <p class="elite">Pro & Elite members have 24/7 access</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2025 FitLife Gym. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>
